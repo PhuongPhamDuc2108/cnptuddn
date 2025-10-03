@@ -1,0 +1,10 @@
+{
+    "pducphuonghd3": {
+        "password": "$2b$12$R8dT80U8jEpz5SgN6aa5rujtzGnONMtWjV6P7YB1IsUaOyV04Hoym",
+        "image_path": "database\\pducphuonghd3.jpg"
+    },
+    "phuong21": {
+        "password": "$2b$12$KQyTZ1QNZLeeuEHQrmPsVe9KfKcET3Pijfd3YJVUXh2bBRyqrycVi",
+        "image_path": "database\\phuong21.jpg"
+    }
+}
